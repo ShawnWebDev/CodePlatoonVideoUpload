@@ -1,0 +1,11 @@
+.env
+.venv
+token.json
+client_secret.json
+test_creds
+test_creds.json
+README.md
+reqDoc.pdf
+
+test_videos/
+__pycache__/
